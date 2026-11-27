@@ -4,7 +4,7 @@ Website for the Goftogu Persian conversation group: upcoming sessions and sessio
 
 ## How to add or update a session
 
-All content is in `data/sessions.json`. Edit it on GitHub (pencil icon) and commit. Vercel redeploys within a minute.
+All content is in `data/sessions.json`. Edit it on GitHub (pencil icon) and commit. GitHub Pages republishes within a minute or two.
 
 - **New upcoming session:** add an object to `sessions` with a future `date` (YYYY-MM-DD) and `time` (HH:MM). Leave `summary`, `points`, `vocab`, `quote` empty.
 - **After the session:** fill in `summary`, `points` (key discussion points), `vocab` (new words with meaning) and optionally `quote`.
